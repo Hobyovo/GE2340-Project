@@ -1,0 +1,26 @@
+[
+  {
+    "task": "GE2340 AI: Past, Present, & Future",
+    "date": "2026-12-08",
+    "time": "18:30 - 20:30",
+    "type": "exam"
+  },
+  {
+    "task": "CS4335 Design and Analysis of Algorithms",
+    "date": "2026-12-09",
+    "time": "18:30 - 20:30",
+    "type": "exam"
+  },
+  {
+    "task": "CS3334 Data Structures",
+    "date": "2026-12-14",
+    "time": "14:00 - 16:00",
+    "type": "exam"
+  },
+  {
+    "task": "CS4394 Info Security and Mgt",
+    "date": "2026-12-19",
+    "time": "18:30 - 20:30",
+    "type": "exam"
+  }
+]
